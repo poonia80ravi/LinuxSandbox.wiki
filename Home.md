@@ -1,0 +1,2 @@
+Welcome to the LinuxSandbox wiki!
+A sandbox is a controlled and isolated environment designed for safe malware analysis. On Linux, you can establish a sandbox using various tools and techniques. In this setup, we use VirtualBox as the virtualization platform to create a dedicated virtual machine (VM) for malware analysis. Install a Linux distribution within this VM, configuring it with minimal resources and restricted network access. Running malware within the VM ensures that its impact is contained and isolated from your host system.
